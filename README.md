@@ -12,7 +12,7 @@ quién soy, qué proyectos he construido, con qué tecnologías y cómo contacta
 | Sección | Contenido |
 |---|---|
 | **Hero** | Nombre, especialización, propuesta de valor en dos líneas, botón para descargar el CV en PDF y enlaces a contacto y GitHub. |
-| **Proyectos** | 4 tarjetas con captura o diagrama, problema resuelto, etiquetas del stack y enlace al código. |
+| **Proyectos** | 4 tarjetas con captura o diagrama, problema resuelto, etiquetas del stack y estado del repositorio (el código de estos proyectos todavía es privado). |
 | **Caso de estudio** | Modal del brazo robótico con arquitectura, retos técnicos y métricas. Se abre también con [`#caso-brazo`](https://uris-0.github.io/portafolio/#caso-brazo). |
 | **Stack tecnológico** | Habilidades agrupadas por área (lenguajes, web y móvil, bases de datos, hardware/IoT, herramientas, forma de trabajo), sin barras de porcentaje. |
 | **Trayectoria** | Formación en ISC (ITESI), experiencia y proyecto institucional, en una línea de tiempo. |
