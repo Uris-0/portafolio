@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="ui-monospace,Menlo,Consolas,monospace">
+  <rect width="640" height="400" fill="#ebe6da"/>
+  <defs>
+    <pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#d6d0c2" stroke-width="1"/></pattern>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#14161a"/></marker>
+  </defs>
+  <rect width="640" height="400" fill="url(#g)"/>
+  <!-- Sensor -->
+  <g>
+    <rect x="30" y="70" width="130" height="78" rx="6" fill="#fbfaf6" stroke="#14161a" stroke-width="2"/>
+    <circle cx="66" cy="102" r="17" fill="#14161a"/><circle cx="66" cy="102" r="8" fill="#5b5f66"/>
+    <circle cx="124" cy="102" r="17" fill="#14161a"/><circle cx="124" cy="102" r="8" fill="#5b5f66"/>
+    <text x="95" y="138" text-anchor="middle" font-size="12" fill="#14161a">HC-SR04</text>
+  </g>
+  <!-- Buzzer -->
+  <g>
+    <rect x="30" y="240" width="130" height="70" rx="6" fill="#fbfaf6" stroke="#14161a" stroke-width="2"/>
+    <circle cx="95" cy="268" r="14" fill="none" stroke="#14161a" stroke-width="2"/><circle cx="95" cy="268" r="4" fill="#14161a"/>
+    <text x="95" y="300" text-anchor="middle" font-size="12" fill="#14161a">Buzzer · RD2</text>
+  </g>
+  <!-- PIC -->
+  <g>
+    <rect x="240" y="120" width="140" height="150" rx="6" fill="#14161a"/>
+    <g fill="#5b5f66">
+      <rect x="230" y="135" width="10" height="5"/><rect x="230" y="155" width="10" height="5"/><rect x="230" y="175" width="10" height="5"/><rect x="230" y="195" width="10" height="5"/><rect x="230" y="215" width="10" height="5"/><rect x="230" y="235" width="10" height="5"/>
+      <rect x="380" y="135" width="10" height="5"/><rect x="380" y="155" width="10" height="5"/><rect x="380" y="175" width="10" height="5"/><rect x="380" y="195" width="10" height="5"/><rect x="380" y="215" width="10" height="5"/><rect x="380" y="235" width="10" height="5"/>
+    </g>
+    <text x="310" y="188" text-anchor="middle" font-size="15" font-weight="700" fill="#f3f0e8">PIC16F874A</text>
+    <text x="310" y="210" text-anchor="middle" font-size="11" fill="#ff8a3d">ensamblador</text>
+  </g>
+  <!-- Bluetooth -->
+  <g>
+    <rect x="440" y="160" width="100" height="70" rx="6" fill="#e8590c"/>
+    <path d="M482 178l16 12-16 12V178zm0 24l16 12-16 12" fill="none" stroke="#14161a" stroke-width="0"/>
+    <text x="490" y="193" text-anchor="middle" font-size="14" font-weight="700" fill="#14161a">HC-06</text>
+    <text x="490" y="212" text-anchor="middle" font-size="11" fill="#14161a">9600 baud</text>
+  </g>
+  <!-- Clients -->
+  <g>
+    <rect x="470" y="40" width="140" height="80" rx="6" fill="#fbfaf6" stroke="#14161a" stroke-width="2"/>
+    <polyline points="484,100 500,88 516,94 532,72 548,80 564,62 596,70" fill="none" stroke="#e8590c" stroke-width="3"/>
+    <text x="540" y="58" text-anchor="middle" font-size="11" fill="#14161a">PC · GTK4</text>
+  </g>
+  <g>
+    <rect x="510" y="270" width="70" height="110" rx="10" fill="#fbfaf6" stroke="#14161a" stroke-width="2"/>
+    <text x="545" y="315" text-anchor="middle" font-size="16" font-weight="700" fill="#14161a">42</text>
+    <text x="545" y="330" text-anchor="middle" font-size="10" fill="#5b5f66">cm</text>
+    <rect x="522" y="345" width="46" height="18" rx="4" fill="#14161a"/>
+    <text x="545" y="358" text-anchor="middle" font-size="9" fill="#f3f0e8">ALARMA</text>
+  </g>
+  <!-- Wires -->
+  <g stroke="#14161a" stroke-width="2" fill="none">
+    <path d="M160 100H200V150H228" marker-end="url(#a)"/>
+    <path d="M228 230H200V275H162" marker-end="url(#a)"/>
+    <path d="M392 195H436" marker-end="url(#a)"/>
+  </g>
+  <g stroke="#e8590c" stroke-width="2" stroke-dasharray="6 5" fill="none">
+    <path d="M500 158V124" marker-end="url(#a)"/>
+    <path d="M520 232V266" marker-end="url(#a)"/>
+  </g>
+  <text x="200" y="92" font-size="11" fill="#5b5f66">Trig/Echo</text>
+  <text x="396" y="186" font-size="11" fill="#5b5f66">UART</text>
+  <text x="560" y="146" font-size="11" fill="#b4440a">D:&lt;cm&gt;</text>
+  <text x="530" y="254" font-size="11" fill="#b4440a">'1' / '0'</text>
+  <text x="30" y="380" font-size="12" fill="#5b5f66">Diagrama del sistema</text>
+</svg>

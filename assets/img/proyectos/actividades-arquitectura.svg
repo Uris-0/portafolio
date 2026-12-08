@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="ui-monospace,Menlo,Consolas,monospace">
+  <rect width="640" height="400" fill="#ebe6da"/>
+  <defs><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#14161a"/></marker></defs>
+  <rect x="24" y="40" width="592" height="250" rx="10" fill="none" stroke="#14161a" stroke-width="2" stroke-dasharray="8 6"/>
+  <rect x="40" y="28" width="168" height="24" rx="4" fill="#14161a"/>
+  <text x="124" y="45" text-anchor="middle" font-size="12" fill="#f3f0e8">docker compose</text>
+  <g>
+    <rect x="52" y="100" width="160" height="120" rx="6" fill="#fbfaf6" stroke="#14161a" stroke-width="2"/>
+    <rect x="52" y="100" width="160" height="28" rx="6" fill="#14161a"/>
+    <text x="132" y="119" text-anchor="middle" font-size="12" fill="#f3f0e8">frontend</text>
+    <text x="132" y="160" text-anchor="middle" font-size="16" font-weight="700" fill="#14161a">React</text>
+    <text x="132" y="186" text-anchor="middle" font-size="11" fill="#5b5f66">:3001</text>
+  </g>
+  <g>
+    <rect x="240" y="100" width="160" height="120" rx="6" fill="#fbfaf6" stroke="#14161a" stroke-width="2"/>
+    <rect x="240" y="100" width="160" height="28" rx="6" fill="#14161a"/>
+    <text x="320" y="119" text-anchor="middle" font-size="12" fill="#f3f0e8">backend</text>
+    <text x="320" y="160" text-anchor="middle" font-size="16" font-weight="700" fill="#14161a">PHP · API</text>
+    <text x="320" y="186" text-anchor="middle" font-size="11" fill="#5b5f66">:8083</text>
+  </g>
+  <g>
+    <rect x="428" y="100" width="164" height="120" rx="6" fill="#fbfaf6" stroke="#14161a" stroke-width="2"/>
+    <rect x="428" y="100" width="164" height="28" rx="6" fill="#14161a"/>
+    <text x="510" y="119" text-anchor="middle" font-size="12" fill="#f3f0e8">db</text>
+    <text x="510" y="160" text-anchor="middle" font-size="16" font-weight="700" fill="#14161a">MariaDB</text>
+    <text x="510" y="186" text-anchor="middle" font-size="11" fill="#5b5f66">esquema 2.0.0 → 2.0.5</text>
+  </g>
+  <g stroke="#14161a" stroke-width="2" fill="none">
+    <path d="M212 160H236" marker-end="url(#b)"/>
+    <path d="M400 160H424" marker-end="url(#b)"/>
+  </g>
+  <text x="52" y="258" font-size="11" fill="#5b5f66">volúmenes: uploads · reports · deploys</text>
+  <g>
+    <rect x="200" y="318" width="240" height="56" rx="6" fill="#e8590c"/>
+    <text x="320" y="342" text-anchor="middle" font-size="13" font-weight="700" fill="#14161a">seed.py --reset</text>
+    <text x="320" y="360" text-anchor="middle" font-size="10" fill="#14161a">carga datos de prueba por la API</text>
+  </g>
+  <path d="M320 314V226" stroke="#e8590c" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#b)"/>
+</svg>
