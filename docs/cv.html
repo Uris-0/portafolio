@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>CV — Jesús Uriel Castañeda Rivera</title>
+<!-- Fuente del CV. El PDF se genera con:
+     brave-browser --headless=new --no-pdf-header-footer --print-to-pdf=docs/CV_Jesus_Uriel_Castaneda_Rivera.pdf docs/cv.html -->
+<style>
+  @page { size: letter; margin: 11mm 14mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Space Grotesk", "Segoe UI", Roboto, Arial, sans-serif; color: #14161a; font-size: 9.5pt; line-height: 1.4; }
+  header { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 3px solid #14161a; padding-bottom: 8pt; margin-bottom: 10pt; }
+  h1 { font-size: 22pt; margin: 0; letter-spacing: -.02em; line-height: 1.05; }
+  .role { margin: 4pt 0 0; font-size: 11pt; }
+  .role b { color: #e8590c; }
+  .contact { text-align: right; font-size: 9pt; font-family: "JetBrains Mono", Consolas, monospace; }
+  .contact a { color: inherit; text-decoration: none; }
+  h2 { font-size: 9pt; font-family: "JetBrains Mono", Consolas, monospace; text-transform: uppercase; letter-spacing: .08em; color: #b4440a; margin: 10pt 0 4pt; border-bottom: 1px solid #d6d0c2; padding-bottom: 2pt; }
+  p { margin: 0 0 5pt; }
+  .item { margin-bottom: 7pt; break-inside: avoid; }
+  .item-head { display: flex; justify-content: space-between; gap: 8pt; }
+  .item-head b { font-size: 10.5pt; }
+  .date { font-family: "JetBrains Mono", Consolas, monospace; font-size: 8.5pt; color: #5b5f66; white-space: nowrap; }
+  .org { color: #5b5f66; font-size: 9pt; }
+  ul { margin: 3pt 0 0; padding-left: 13pt; }
+  li { margin-bottom: 2pt; }
+  .skills { display: grid; grid-template-columns: 8.5em 1fr; gap: 3pt 10pt; }
+  .skills dt { font-weight: 700; }
+  .skills dd { margin: 0; }
+  .stack { font-family: "JetBrains Mono", Consolas, monospace; font-size: 8.5pt; color: #5b5f66; }
+</style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Jesús Uriel<br>Castañeda Rivera</h1>
+      <p class="role">Desarrollador Full Stack <b>/</b> Sistemas Embebidos</p>
+    </div>
+    <div class="contact">
+      Irapuato, Guanajuato, México<br>
+      <a href="mailto:uriscast@gmail.com">uriscast@gmail.com</a><br>
+      <a href="https://github.com/Uris-0">github.com/Uris-0</a><br>
+      <a href="https://uris-0.github.io/portafolio/">uris-0.github.io/portafolio</a>
+    </div>
+  </header>
+
+  <h2>Perfil</h2>
+  <p>Estudiante de 7.º semestre de Ingeniería en Sistemas Computacionales. Desarrollo aplicaciones web con React, PHP y SQL,
+  y sistemas embebidos con microcontroladores PIC, Bluetooth e I²C. Experiencia en un laboratorio de investigación
+  manteniendo un frontend en React y guiando a estudiantes de servicio social.</p>
+
+  <h2>Experiencia</h2>
+  <div class="item">
+    <div class="item-head"><b>Desarrollador — Ward Lab</b><span class="date">2026</span></div>
+    <p class="org">Proyectos internos de un laboratorio de investigación</p>
+    <ul>
+      <li>Mantenimiento del frontend en React y Vite: limpieza de dependencias, rutas y configuración; pruebas con Vitest.</li>
+      <li>Entorno local del sistema interno de actividades con Docker Compose (React, PHP, MariaDB), migraciones de esquema y script de carga de datos por la API.</li>
+      <li>Investigación y documentación de errores para el equipo.</li>
+    </ul>
+  </div>
+  <div class="item">
+    <div class="item-head"><b>Mentor de estudiantes de servicio social</b><span class="date">2026</span></div>
+    <p class="org">Proyecto «Monitor de sistemas» · 3 equipos</p>
+    <ul>
+      <li>Redacción de issues con criterios de aceptación, revisión semanal de código y seguimiento en GitHub Projects.</li>
+    </ul>
+  </div>
+
+  <h2>Proyectos</h2>
+  <div class="item">
+    <div class="item-head"><b>Brazo robótico de 5 servos controlado por Bluetooth</b><span class="date">Dic 2026</span></div>
+    <p class="stack">C (HI-TECH) · PIC16F874A · I²C/PCA9685 · UART/Bluetooth · Python · NumPy · Matplotlib</p>
+    <ul>
+      <li>Firmware que mueve los servos de 1° en 1° (25 °/s) y arranca desde una pose guardada en EEPROM; usa 177 de 192 bytes de RAM.</li>
+      <li>Programa de control con modelo Denavit-Hartenberg que bloquea los movimientos que harían chocar el brazo con la mesa.</li>
+    </ul>
+  </div>
+  <div class="item">
+    <div class="item-head"><b>Medidor de distancia inalámbrico</b><span class="date">Nov 2026</span></div>
+    <p class="stack">Ensamblador PIC · HC-SR04 · HC-06 · Python/GTK4 · Android</p>
+    <ul><li>Lecturas en tiempo real por Bluetooth, gráfica en la PC y alarma controlada desde una app Android.</li></ul>
+  </div>
+  <div class="item">
+    <div class="item-head"><b>Fitness Center — app móvil</b><span class="date">Nov 2026</span></div>
+    <p class="stack">React Native · Expo · TypeScript · Expo Router · SQLite</p>
+    <ul><li>Registro de nutrición, entrenamiento, peso, sueño y hábitos sin conexión; cálculo de IMC, TMB y metas de macros.</li></ul>
+  </div>
+
+  <h2>Formación</h2>
+  <div class="item">
+    <div class="item-head"><b>Ingeniería en Sistemas Computacionales</b><span class="date">En curso · 7.º semestre</span></div>
+    <p class="org">Instituto Tecnológico Superior de Irapuato (ITESI)</p>
+  </div>
+
+  <h2>Habilidades</h2>
+  <dl class="skills">
+    <dt>Lenguajes</dt><dd>JavaScript, TypeScript, Python, PHP, C#, C, ensamblador PIC, SQL</dd>
+    <dt>Web y móvil</dt><dd>HTML5, CSS3, React, Vite, React Native/Expo, APIs REST</dd>
+    <dt>Bases de datos</dt><dd>MySQL, MariaDB, SQLite</dd>
+    <dt>Hardware / IoT</dt><dd>PIC16F87xA, UART/Bluetooth, I²C, servomotores, sensores, Arduino</dd>
+    <dt>Herramientas</dt><dd>Git, GitHub (Issues, Projects), Docker Compose, Linux, Vitest</dd>
+  </dl>
+</body>
+</html>
