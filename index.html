@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jesús Uriel Castañeda Rivera — Desarrollador Full Stack y Sistemas Embebidos</title>
+  <meta name="description" content="Portafolio de Jesús Uriel Castañeda Rivera, estudiante de Ingeniería en Sistemas Computacionales (ITESI). Aplicaciones web con React y PHP, y sistemas embebidos con PIC y Bluetooth.">
+  <meta name="theme-color" content="#14161a">
+  <meta property="og:title" content="Jesús Uriel Castañeda Rivera — Portafolio">
+  <meta property="og:description" content="Desarrollo web full stack y sistemas embebidos.">
+  <meta property="og:image" content="assets/img/proyectos/brazo-posicion-inicial.webp">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Navegación principal">
+      <a class="nav__brand" href="#inicio" aria-label="Inicio">
+        <span class="nav__mark" aria-hidden="true">JU</span>
+        <span class="nav__name">Uriel Castañeda</span>
+      </a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu">
+        <span class="sr-only">Abrir menú</span>
+        <span class="nav__bars" aria-hidden="true"></span>
+      </button>
+      <ul class="nav__menu" id="menu">
+        <li><a href="#proyectos"><span class="nav__num">01</span>Proyectos</a></li>
+        <li><a href="#stack"><span class="nav__num">02</span>Stack</a></li>
+        <li><a href="#trayectoria"><span class="nav__num">03</span>Trayectoria</a></li>
+        <li><a href="#contacto"><span class="nav__num">04</span>Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero__grid" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <p class="eyebrow">Ingeniería en Sistemas Computacionales · ITESI</p>
+        <h1 class="hero__title" id="hero-title">
+          Jesús Uriel<br>Castañeda Rivera
+        </h1>
+        <p class="hero__role">Desarrollador Full Stack <span aria-hidden="true">/</span> Sistemas Embebidos</p>
+        <p class="hero__value">
+          Construyo software de punta a punta: interfaces en React, APIs en PHP y bases de datos SQL,
+          y también el firmware en C que mueve un brazo robótico por Bluetooth.
+        </p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="docs/CV_Jesus_Uriel_Castaneda_Rivera.pdf" download>
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Descargar CV (PDF)
+          </a>
+          <a class="btn btn--ghost" href="#contacto">Contactar</a>
+          <a class="btn btn--link" href="https://github.com/Uris-0" target="_blank" rel="noopener">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.4-5.27 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
+            github.com/Uris-0
+          </a>
+        </div>
+        <dl class="hero__facts">
+          <div><dt>Base</dt><dd>Irapuato, Gto. · México</dd></div>
+          <div><dt>Enfoque</dt><dd>Web full stack · IoT</dd></div>
+          <div><dt>Estado</dt><dd><span class="dot" aria-hidden="true"></span>Disponible para prácticas</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ============ PROYECTOS ============ -->
+    <section class="section" id="proyectos" aria-labelledby="proyectos-title">
+      <div class="container">
+        <header class="section__head">
+          <p class="section__num">01</p>
+          <h2 class="section__title" id="proyectos-title">Proyectos</h2>
+          <p class="section__lead">Trabajo académico y profesional. Cada tarjeta dice qué problema resolví y con qué.</p>
+        </header>
+
+        <div class="projects">
+          <!-- Proyecto destacado -->
+          <article class="project project--featured" aria-labelledby="p1-title">
+            <figure class="project__media">
+              <img src="assets/img/proyectos/brazo-posicion-inicial.webp" width="649" height="866" loading="lazy" decoding="async"
+                   alt="Brazo robótico impreso en 3D, blanco y naranja, en su posición inicial sobre la mesa de trabajo">
+            </figure>
+            <div class="project__body">
+              <p class="project__kicker">Sistemas embebidos · Destacado</p>
+              <h3 class="project__title" id="p1-title">Brazo robótico de 5 servos controlado por Bluetooth</h3>
+              <p class="project__desc">
+                Mover un brazo impreso en 3D desde la computadora, sin cables y sin golpes. Un PIC16F874A recibe
+                comandos por Bluetooth y escribe las posiciones por I²C a un driver PCA9685. Un modelo
+                Denavit-Hartenberg en Python bloquea antes de enviarlo cualquier movimiento que haría chocar el brazo con la mesa.
+              </p>
+              <ul class="tags" aria-label="Tecnologías">
+                <li>C (HI-TECH)</li><li>PIC16F874A</li><li>I²C · PCA9685</li><li>UART · Bluetooth</li><li>Python</li><li>NumPy</li><li>Matplotlib</li>
+              </ul>
+              <div class="project__links">
+                <button class="btn btn--primary btn--sm" type="button" data-modal="modal-brazo">Ver caso de estudio</button>
+                <a class="link-arrow" href="https://github.com/Uris-0/brazo-robotico-bluetooth" target="_blank" rel="noopener">Código</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project" aria-labelledby="p2-title">
+            <figure class="project__media project__media--diagram">
+              <img src="assets/img/proyectos/distancia-diagrama.svg" width="640" height="400" loading="lazy" decoding="async"
+                   alt="Diagrama: el sensor HC-SR04 y un buzzer conectados al PIC, que envía la distancia por Bluetooth a una app de escritorio y a una app Android">
+            </figure>
+            <div class="project__body">
+              <p class="project__kicker">IoT · Comunicación serie</p>
+              <h3 class="project__title" id="p2-title">Medidor de distancia inalámbrico</h3>
+              <p class="project__desc">
+                Ver en tiempo real la distancia de un sensor ultrasónico desde la PC o el celular y activar
+                una alarma a distancia. El firmware en ensamblador manda <code>D:&lt;cm&gt;</code> por Bluetooth;
+                la app de escritorio grafica las lecturas y la app Android controla el buzzer.
+              </p>
+              <ul class="tags" aria-label="Tecnologías">
+                <li>Ensamblador PIC</li><li>HC-SR04</li><li>HC-06</li><li>Python · GTK4</li><li>Android</li>
+              </ul>
+              <div class="project__links">
+                <a class="link-arrow" href="https://github.com/Uris-0/medidor-distancia-bluetooth" target="_blank" rel="noopener">Código</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project" aria-labelledby="p3-title">
+            <figure class="project__media project__media--diagram">
+              <img src="assets/img/proyectos/fitness-modulos.svg" width="640" height="400" loading="lazy" decoding="async"
+                   alt="Diagrama de los módulos de la app Fitness Center: Hoy, Nutrición, Entrenamiento, Progreso y Coach, sobre una base de datos SQLite local">
+            </figure>
+            <div class="project__body">
+              <p class="project__kicker">Desarrollo móvil</p>
+              <h3 class="project__title" id="p3-title">Fitness Center — app móvil</h3>
+              <p class="project__desc">
+                Registrar en una sola app la comida, los entrenamientos, el peso, el sueño y los hábitos, sin internet.
+                Calcula IMC, TMB y metas de macros. Su coach responde con los propios registros del usuario y no inventa datos.
+              </p>
+              <ul class="tags" aria-label="Tecnologías">
+                <li>React Native</li><li>Expo</li><li>TypeScript</li><li>Expo Router</li><li>SQLite</li>
+              </ul>
+              <div class="project__links">
+                <a class="link-arrow" href="https://github.com/Uris-0/App-fitnes" target="_blank" rel="noopener">Código</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project" aria-labelledby="p4-title">
+            <figure class="project__media project__media--diagram">
+              <img src="assets/img/proyectos/actividades-arquitectura.svg" width="640" height="400" loading="lazy" decoding="async"
+                   alt="Diagrama de contenedores Docker: frontend React, backend PHP y base de datos MariaDB, más un script de carga de datos que usa la API">
+            </figure>
+            <div class="project__body">
+              <p class="project__kicker">Full stack · DevOps</p>
+              <h3 class="project__title" id="p4-title">Sistema interno de actividades — entorno local</h3>
+              <p class="project__desc">
+                Levantar en cualquier equipo el sistema interno de un laboratorio de investigación. Lo dejé en Docker Compose
+                (React, PHP y MariaDB), apliqué las migraciones de la base y escribí un script que carga datos de prueba por la API.
+                En el proceso documenté varios errores del sistema.
+              </p>
+              <ul class="tags" aria-label="Tecnologías">
+                <li>Docker Compose</li><li>React</li><li>PHP</li><li>MariaDB</li><li>Python</li>
+              </ul>
+              <div class="project__links">
+                <span class="badge-private" title="Código de un laboratorio, no público">Repositorio privado</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STACK ============ -->
+    <section class="section section--alt" id="stack" aria-labelledby="stack-title">
+      <div class="container">
+        <header class="section__head">
+          <p class="section__num">02</p>
+          <h2 class="section__title" id="stack-title">Stack tecnológico</h2>
+          <p class="section__lead">Agrupado por área. Sin porcentajes: cada herramienta aparece en al menos un proyecto de esta página.</p>
+        </header>
+        <div class="skills">
+          <article class="skill">
+            <h3 class="skill__title"><span aria-hidden="true">&lt;/&gt;</span> Lenguajes</h3>
+            <ul class="tags tags--plain"><li>JavaScript</li><li>TypeScript</li><li>Python</li><li>PHP</li><li>C#</li><li>C</li><li>Ensamblador PIC</li><li>SQL</li></ul>
+          </article>
+          <article class="skill">
+            <h3 class="skill__title"><span aria-hidden="true">▢</span> Desarrollo web y móvil</h3>
+            <ul class="tags tags--plain"><li>HTML5</li><li>CSS3</li><li>React</li><li>Vite</li><li>React Native · Expo</li><li>APIs REST</li></ul>
+          </article>
+          <article class="skill">
+            <h3 class="skill__title"><span aria-hidden="true">≡</span> Bases de datos</h3>
+            <ul class="tags tags--plain"><li>MySQL</li><li>MariaDB</li><li>SQLite</li><li>Migraciones de esquema</li></ul>
+          </article>
+          <article class="skill">
+            <h3 class="skill__title"><span aria-hidden="true">⌁</span> Hardware / IoT</h3>
+            <ul class="tags tags--plain"><li>PIC16F87xA</li><li>UART · Bluetooth (HC-05/06)</li><li>I²C · PCA9685</li><li>Servomotores</li><li>Sensores ultrasónicos</li><li>Arduino</li></ul>
+          </article>
+          <article class="skill">
+            <h3 class="skill__title"><span aria-hidden="true">⚙</span> Herramientas</h3>
+            <ul class="tags tags--plain"><li>Git · GitHub</li><li>GitHub Projects</li><li>Docker · Compose</li><li>Linux</li><li>Vitest</li><li>K150 · picpro</li></ul>
+          </article>
+          <article class="skill">
+            <h3 class="skill__title"><span aria-hidden="true">◎</span> Forma de trabajo</h3>
+            <ul class="tags tags--plain"><li>Issues con criterios de aceptación</li><li>Revisión de código</li><li>Documentación técnica</li><li>Liderazgo de equipo</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TRAYECTORIA ============ -->
+    <section class="section" id="trayectoria" aria-labelledby="trayectoria-title">
+      <div class="container">
+        <header class="section__head">
+          <p class="section__num">03</p>
+          <h2 class="section__title" id="trayectoria-title">Trayectoria y formación</h2>
+        </header>
+        <ol class="timeline">
+          <li class="timeline__item">
+            <p class="timeline__date">En curso</p>
+            <article>
+              <h3 class="timeline__title">Ingeniería en Sistemas Computacionales</h3>
+              <p class="timeline__org">Instituto Tecnológico Superior de Irapuato (ITESI) · 7.º semestre</p>
+              <p>Programación web, bases de datos, sistemas programables y microcontroladores. Prácticas de laboratorio con PIC: comunicación serie, Bluetooth y control de servomotores.</p>
+            </article>
+          </li>
+          <li class="timeline__item">
+            <p class="timeline__date">2026</p>
+            <article>
+              <h3 class="timeline__title">Desarrollador — Ward Lab</h3>
+              <p class="timeline__org">Proyectos internos de un laboratorio de investigación</p>
+              <p>Mantenimiento del frontend en React y Vite, limpieza de dependencias, investigación de errores y pruebas con Vitest. Entregas versionadas por ramas semanales.</p>
+            </article>
+          </li>
+          <li class="timeline__item">
+            <p class="timeline__date">2026</p>
+            <article>
+              <h3 class="timeline__title">Mentor de estudiantes de servicio social</h3>
+              <p class="timeline__org">Proyecto «Monitor de sistemas» · 3 equipos</p>
+              <p>Redacto las issues con criterios de aceptación, reviso el código cada semana y llevo los tableros de GitHub Projects de cada equipo.</p>
+            </article>
+          </li>
+          <li class="timeline__item">
+            <p class="timeline__date">Dic 2026</p>
+            <article>
+              <h3 class="timeline__title">Proyecto institucional: brazo robótico por Bluetooth</h3>
+              <p class="timeline__org">Sistemas Programables · ITESI · equipo de 4</p>
+              <p>Firmware del PIC, protocolo serie y programa de control con modelo cinemático. Ver el <button class="text-btn" type="button" data-modal="modal-brazo">caso de estudio</button>.</p>
+            </article>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ CONTACTO ============ -->
+    <section class="section section--dark" id="contacto" aria-labelledby="contacto-title">
+      <div class="container contact">
+        <header class="section__head">
+          <p class="section__num">04</p>
+          <h2 class="section__title" id="contacto-title">Contacto</h2>
+          <p class="section__lead">¿Tienes una vacante, un proyecto o una pregunta? Escríbeme por el formulario o por cualquiera de estos enlaces.</p>
+          <ul class="contact__links">
+            <li><a href="mailto:uriscast@gmail.com"><span>Correo</span>uriscast@gmail.com</a></li>
+            <li><a href="https://github.com/Uris-0" target="_blank" rel="noopener"><span>GitHub</span>github.com/Uris-0</a></li>
+            <li><a href="https://www.linkedin.com/in/uriel-castaneda" target="_blank" rel="noopener"><span>LinkedIn</span>linkedin.com/in/uriel-castaneda</a></li>
+          </ul>
+        </header>
+
+        <form class="form" id="contact-form" action="mailto:uriscast@gmail.com" method="post" enctype="text/plain" novalidate>
+          <div class="field">
+            <label for="nombre">Nombre</label>
+            <input id="nombre" name="nombre" type="text" autocomplete="name" required minlength="2" maxlength="80" aria-describedby="nombre-error">
+            <p class="field__error" id="nombre-error" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="correo">Correo electrónico</label>
+            <input id="correo" name="correo" type="email" autocomplete="email" required maxlength="120" aria-describedby="correo-error">
+            <p class="field__error" id="correo-error" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="asunto">Asunto</label>
+            <select id="asunto" name="asunto" required aria-describedby="asunto-error">
+              <option value="">Elige una opción</option>
+              <option>Vacante o prácticas profesionales</option>
+              <option>Proyecto freelance</option>
+              <option>Otro</option>
+            </select>
+            <p class="field__error" id="asunto-error" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="5" required minlength="20" maxlength="1500" aria-describedby="mensaje-error mensaje-count"></textarea>
+            <p class="field__hint" id="mensaje-count">0 / 1500</p>
+            <p class="field__error" id="mensaje-error" aria-live="polite"></p>
+          </div>
+          <button class="btn btn--primary" type="submit">Enviar mensaje</button>
+          <p class="form__status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>© <span id="year">2026</span> Jesús Uriel Castañeda Rivera</p>
+      <p>HTML, CSS y JavaScript sin frameworks · <a href="https://github.com/Uris-0/portafolio" target="_blank" rel="noopener">Código del sitio</a></p>
+    </div>
+  </footer>
+
+  <!-- ============ MODAL: CASO DE ESTUDIO ============ -->
+  <dialog class="modal" id="modal-brazo" aria-labelledby="modal-brazo-title">
+    <article class="modal__panel">
+      <header class="modal__head">
+        <div>
+          <p class="project__kicker">Caso de estudio</p>
+          <h2 id="modal-brazo-title">Brazo robótico de 5 servos controlado por Bluetooth</h2>
+        </div>
+        <button class="modal__close" type="button" data-close aria-label="Cerrar caso de estudio">×</button>
+      </header>
+
+      <div class="modal__body">
+        <section aria-labelledby="mb-problema">
+          <h3 id="mb-problema">El problema</h3>
+          <p>
+            Un brazo impreso en 3D con cinco servos (pinza, muñeca, codo, hombro y base) tenía que moverse desde la computadora,
+            sin cables, de forma suave y sin chocar con la mesa ni con su propia base. El reto: un PIC16F874A con
+            <strong>192 bytes de RAM</strong> y 4 MHz de reloj.
+          </p>
+        </section>
+
+        <section aria-labelledby="mb-arq">
+          <h3 id="mb-arq">Arquitectura</h3>
+          <figure class="modal__figure">
+            <img src="assets/img/proyectos/brazo-diagrama-bloques.webp" width="1200" height="707" loading="lazy" decoding="async"
+                 alt="Diagrama de bloques: computadora con Python, módulo Bluetooth HC-05 a 9600 baud, PIC16F874A, driver PCA9685 por I2C y cinco servos; alimentación con fuente de 13.8 V, regulador LM2596 para la lógica y XL4015 para los servos">
+            <figcaption>La PC manda comandos por Bluetooth y el PCA9685 genera el PWM. La lógica y los servos tienen fuentes separadas.</figcaption>
+          </figure>
+          <ol class="steps">
+            <li><strong>PC (Python):</strong> interfaz con modelo 3D y matriz Denavit-Hartenberg editable. Calcula la posición de cada eslabón antes de mandar el comando.</li>
+            <li><strong>Enlace:</strong> UART a 9600 baud por un módulo HC-05 (SPBRG = 25, error de 0.16 %).</li>
+            <li><strong>PIC16F874A (C):</strong> interpreta los comandos, recuerda la posición de cada servo, avanza de 1° en 1° y guarda la posición inicial en EEPROM.</li>
+            <li><strong>PCA9685:</strong> genera las cinco señales PWM de 50 Hz por su cuenta. El PIC solo escribe por I²C (100 kHz) cuando algo cambia.</li>
+          </ol>
+        </section>
+
+        <div class="modal__gallery">
+          <figure>
+            <img src="assets/img/proyectos/brazo-gui-cinematica.webp" width="1200" height="650" loading="lazy" decoding="async"
+                 alt="Captura del programa de control: vista 3D del brazo, matriz Denavit-Hartenberg y botones para cada articulación">
+            <figcaption>Programa de control: vista 3D y matriz D-H.</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/img/proyectos/brazo-protoboard.webp" width="560" height="747" loading="lazy" decoding="async"
+                 alt="Protoboard con el PIC16F874A, el módulo Bluetooth y el driver PCA9685 cableados">
+            <figcaption>PIC, Bluetooth y PCA9685 en protoboard.</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/img/proyectos/brazo-medidas.webp" width="487" height="865" loading="lazy" decoding="async"
+                 alt="Foto del brazo con las medidas de cada eslabón anotadas: 18, 14, 10 y 10 centímetros">
+            <figcaption>Medidas reales de los eslabones para el modelo.</figcaption>
+          </figure>
+        </div>
+
+        <section aria-labelledby="mb-retos">
+          <h3 id="mb-retos">Retos técnicos superados</h3>
+          <ul class="checklist">
+            <li><strong>Un servo no informa su posición.</strong> Si el brazo arrancaba en una posición desconocida, daba un golpe. Solución: el PIC recuerda el último ángulo, se mueve a 25°/s y siempre arranca desde una pose guardada en EEPROM.</li>
+            <li><strong>Poca memoria.</strong> Pasar la generación del PWM al PCA9685 liberó al PIC; el programa usa el 70 % de la memoria de programa y el 92 % de la RAM.</li>
+            <li><strong>Choques que los límites por servo no detectan.</strong> Con las medidas reales (18, 14, 10 y 10 cm), el modelo D-H calcula la altura de cada eslabón y bloquea el movimiento si alguno baja de la mesa.</li>
+            <li><strong>Dos fuentes de 5 V.</strong> Los servos toman su corriente de un XL4015 y la lógica de un LM2596, así el consumo de los motores no afecta al PIC ni al Bluetooth.</li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="mb-metricas">
+          <h3 id="mb-metricas">Métricas y resultados</h3>
+          <dl class="metrics">
+            <div><dt>Frecuencia PWM</dt><dd>50 Hz</dd></div>
+            <div><dt>Resolución</dt><dd>0.44° / cuenta</dd></div>
+            <div><dt>Velocidad</dt><dd>25 °/s</dd></div>
+            <div><dt>Memoria de programa</dt><dd>70.2 %</dd></div>
+            <div><dt>RAM usada</dt><dd>177 / 192 B</dd></div>
+            <div><dt>Pruebas de choque</dt><dd>6 / 6 correctas</dd></div>
+          </dl>
+          <p>En las pruebas, el modelo dejó pasar las cuatro poses libres y bloqueó las dos que habrían golpeado la mesa (hombro −30° y muñeca −60°).</p>
+        </section>
+      </div>
+    </article>
+  </dialog>
+</body>
+</html>
