@@ -69,6 +69,12 @@
     dialog.addEventListener("click", (e) => { if (e.target === dialog) closeModal(dialog); });
   });
 
+  // Enlace directo al caso de estudio: index.html#caso-brazo
+  if (location.hash === "#caso-brazo") {
+    const d = document.getElementById("modal-brazo");
+    if (d) openModal(d, document.querySelector("[data-modal='modal-brazo']"));
+  }
+
   /* ---------- Formulario de contacto ---------- */
   const form = document.getElementById("contact-form");
   if (!form) return;
